@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Game-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController useStoryboardIdentifierAsRestorationIdentifier="YES" id="BYZ-38-t0r" customClass="ViewController" customModule="XO_game" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jDC-sc-eF2">
+                                <rect key="frame" x="50.666666666666657" y="384" width="84" height="84"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="84" id="VYb-QY-j3G"/>
+                                    <constraint firstAttribute="width" constant="84" id="npW-is-0J6"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title=""/>
+                                <connections>
+                                    <action selector="clickButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="54d-go-Tdw"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4Sw-XB-bBo">
+                                <rect key="frame" x="154.66666666666666" y="384" width="84" height="84"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="84" id="aYF-uB-rBW"/>
+                                    <constraint firstAttribute="height" constant="84" id="q0b-yH-SWG"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title=""/>
+                                <connections>
+                                    <action selector="clickButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="QBK-nx-AFy"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="AdZ-2b-5vz">
+                                <rect key="frame" x="258.66666666666669" y="384" width="84" height="84"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="84" id="Z2R-f5-HTQ"/>
+                                    <constraint firstAttribute="height" constant="84" id="twa-60-y02"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title=""/>
+                                <connections>
+                                    <action selector="clickButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Iwd-P9-zcP"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xgL-7I-jM8">
+                                <rect key="frame" x="50.666666666666657" y="488" width="84" height="84"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="84" id="bET-Np-jkq"/>
+                                    <constraint firstAttribute="width" constant="84" id="eBi-n4-6ep"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title=""/>
+                                <connections>
+                                    <action selector="clickButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="jd1-LF-Yyi"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Nk1-XX-og3">
+                                <rect key="frame" x="154.66666666666666" y="488" width="84" height="84"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="84" id="3d9-0I-Jvs"/>
+                                    <constraint firstAttribute="width" constant="84" id="4Tn-kJ-r6m"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title=""/>
+                                <connections>
+                                    <action selector="clickButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="a4M-R1-Khb"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2QS-CA-A5O">
+                                <rect key="frame" x="258.66666666666669" y="488" width="84" height="84"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="84" id="D8H-mi-CfE"/>
+                                    <constraint firstAttribute="width" constant="84" id="gFF-ca-Cpo"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title=""/>
+                                <connections>
+                                    <action selector="clickButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="QJR-pM-6F6"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YWe-44-4di">
+                                <rect key="frame" x="0.0" y="100" width="393" height="74"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="74" id="dfp-qj-l4A"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="MarkerFelt-Thin" family="Marker Felt" pointSize="40"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Zyy-UF-L5D">
+                                <rect key="frame" x="157" y="659" width="79" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="gray" title="Restart"/>
+                                <connections>
+                                    <action selector="restart:" destination="BYZ-38-t0r" eventType="touchUpInside" id="oav-wY-aif"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Egf-qm-7n8">
+                                <rect key="frame" x="50.666666666666657" y="280" width="84" height="84"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="84" id="2py-4S-YfE"/>
+                                    <constraint firstAttribute="width" constant="84" id="G3L-mp-6IF"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain"/>
+                                <connections>
+                                    <action selector="clickButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="kVp-dE-YG3"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="lvv-qQ-cRa">
+                                <rect key="frame" x="154.66666666666666" y="280" width="84" height="84"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="84" id="XZz-jh-O7G"/>
+                                    <constraint firstAttribute="height" constant="84" id="mAb-ek-eIP"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title=""/>
+                                <connections>
+                                    <action selector="clickButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="DFx-yh-Dcn"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wlU-u3-1zp">
+                                <rect key="frame" x="258.66666666666669" y="280" width="84" height="84"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="84" id="Ab2-VA-fdu"/>
+                                    <constraint firstAttribute="width" constant="84" id="eej-nI-JGh"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title=""/>
+                                <connections>
+                                    <action selector="clickButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="ajz-Jq-Qw8"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="NC6-Qv-Bqd">
+                                <rect key="frame" x="0.0" y="592" width="393" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="aMh-E7-t6P"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="MarkerFelt-Thin" family="Marker Felt" pointSize="40"/>
+                                <color key="textColor" red="0.3411764706" green="0.1529411765" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="wlU-u3-1zp" firstAttribute="leading" secondItem="lvv-qQ-cRa" secondAttribute="trailing" constant="20" id="1bD-X8-xDh"/>
+                            <constraint firstItem="xgL-7I-jM8" firstAttribute="top" secondItem="jDC-sc-eF2" secondAttribute="bottom" constant="20" id="3NP-Mv-vNH"/>
+                            <constraint firstItem="NC6-Qv-Bqd" firstAttribute="top" secondItem="xgL-7I-jM8" secondAttribute="bottom" constant="20" id="9K1-jO-c0y"/>
+                            <constraint firstItem="2QS-CA-A5O" firstAttribute="top" secondItem="AdZ-2b-5vz" secondAttribute="bottom" constant="20" id="B7t-Xb-ta5"/>
+                            <constraint firstItem="YWe-44-4di" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="BVd-EK-Em6"/>
+                            <constraint firstItem="NC6-Qv-Bqd" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="EJl-Wu-X7x"/>
+                            <constraint firstItem="4Sw-XB-bBo" firstAttribute="top" secondItem="lvv-qQ-cRa" secondAttribute="bottom" constant="20" id="FnS-00-YT2"/>
+                            <constraint firstItem="Nk1-XX-og3" firstAttribute="top" secondItem="4Sw-XB-bBo" secondAttribute="bottom" constant="20" id="G3N-o3-dgk"/>
+                            <constraint firstItem="jDC-sc-eF2" firstAttribute="top" secondItem="Egf-qm-7n8" secondAttribute="bottom" constant="20" id="GTD-e0-u0t"/>
+                            <constraint firstItem="4Sw-XB-bBo" firstAttribute="leading" secondItem="jDC-sc-eF2" secondAttribute="trailing" constant="20" id="MXe-Qe-0TZ"/>
+                            <constraint firstItem="YWe-44-4di" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="OGS-dy-hU6"/>
+                            <constraint firstItem="4Sw-XB-bBo" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="QwR-JO-EaC"/>
+                            <constraint firstItem="jDC-sc-eF2" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="T1Z-8a-0Rb"/>
+                            <constraint firstItem="AdZ-2b-5vz" firstAttribute="leading" secondItem="4Sw-XB-bBo" secondAttribute="trailing" constant="20" id="YOy-ZQ-bq1"/>
+                            <constraint firstItem="4Sw-XB-bBo" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="Z8k-Ti-roO"/>
+                            <constraint firstItem="AdZ-2b-5vz" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="abr-Kk-Euw"/>
+                            <constraint firstItem="lvv-qQ-cRa" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="bie-gA-sVj"/>
+                            <constraint firstItem="Nk1-XX-og3" firstAttribute="leading" secondItem="xgL-7I-jM8" secondAttribute="trailing" constant="20" id="e52-EL-Cbx"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="Zyy-UF-L5D" secondAttribute="bottom" constant="90" id="kId-Fj-f8o"/>
+                            <constraint firstItem="NC6-Qv-Bqd" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="msi-19-qNW"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="YWe-44-4di" secondAttribute="trailing" id="p1l-cc-9FS"/>
+                            <constraint firstItem="lvv-qQ-cRa" firstAttribute="leading" secondItem="Egf-qm-7n8" secondAttribute="trailing" constant="20" id="q1S-AF-5hc"/>
+                            <constraint firstItem="2QS-CA-A5O" firstAttribute="leading" secondItem="Nk1-XX-og3" secondAttribute="trailing" constant="20" id="rBW-Nh-xRn"/>
+                            <constraint firstItem="AdZ-2b-5vz" firstAttribute="top" secondItem="wlU-u3-1zp" secondAttribute="bottom" constant="20" id="s0M-aT-Gme"/>
+                            <constraint firstItem="Nk1-XX-og3" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="tpj-xe-2zo"/>
+                            <constraint firstItem="Zyy-UF-L5D" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="wr8-nj-naq"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="NC6-Qv-Bqd" secondAttribute="trailing" id="y08-b5-Gnt"/>
+                            <constraint firstItem="YWe-44-4di" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="100" id="zwi-fF-DUN"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Game" id="6Bc-5q-zuE"/>
+                    <connections>
+                        <outlet property="orderLabel" destination="NC6-Qv-Bqd" id="dLD-Hn-eSG"/>
+                        <outlet property="winLabel" destination="YWe-44-4di" id="Qip-Di-Hex"/>
+                        <outletCollection property="arrayButton" destination="Egf-qm-7n8" collectionClass="NSMutableArray" id="eCM-MO-DCx"/>
+                        <outletCollection property="arrayButton" destination="lvv-qQ-cRa" collectionClass="NSMutableArray" id="2iw-6w-8Jy"/>
+                        <outletCollection property="arrayButton" destination="wlU-u3-1zp" collectionClass="NSMutableArray" id="sPJ-bP-TMl"/>
+                        <outletCollection property="arrayButton" destination="jDC-sc-eF2" collectionClass="NSMutableArray" id="WR6-82-QaD"/>
+                        <outletCollection property="arrayButton" destination="4Sw-XB-bBo" collectionClass="NSMutableArray" id="vbA-Y6-YfA"/>
+                        <outletCollection property="arrayButton" destination="AdZ-2b-5vz" collectionClass="NSMutableArray" id="5gi-Rs-tn7"/>
+                        <outletCollection property="arrayButton" destination="xgL-7I-jM8" collectionClass="NSMutableArray" id="EyW-tk-bbJ"/>
+                        <outletCollection property="arrayButton" destination="Nk1-XX-og3" collectionClass="NSMutableArray" id="jKs-rT-547"/>
+                        <outletCollection property="arrayButton" destination="2QS-CA-A5O" collectionClass="NSMutableArray" id="eB1-Wu-wHR"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="983.96946564885491" y="-2.1126760563380285"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
